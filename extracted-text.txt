@@ -1,0 +1,736 @@
+Banco de Situações-Problema - Formato Estruturado
+
+
+
+Cenário 1 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Como você reage à zombaria repetida? Pergunta 2: Qual atitude você toma para mudar essa dinâmica?
+
+Pergunta 1
+
+Como você reage à zombaria repetida? Pergunta 2: Qual atitude você toma para mudar essa dinâmica?
+
+Alternativas:
+
+- A1. Falar com o professor, discretamente, sobre o apelido pejorativo constante.IP *(Perfil: IP)* — O professor deve intervir imediatamente e cortar atitudes de gozação e deboche em sala de aula.
+
+- A2. Ficar quieto e parar de tentar responder às perguntas na aula para evitar que zombem de você também.V *(Perfil: V)* — A vítima frequentemente silencia ou evita atividades escolares por medo constante de assédios, resultando em queda no desempenho acadêmico.
+
+- A3. Rir junto, pensando que é apenas uma "brincadeira" e que o colega é "sensível demais".E *(Perfil: E)* — A omissão ou o riso valida o comportamento agressivo do agressor, que busca status e poder, e ajuda a perpetuar o bullying.
+
+- A4. Dizer ao colega que está sendo zoado para ele "dar um soco na cara do valentão" se ele não parar.VA *(Perfil: VA)* — Reagir com agressividade física ou revide intensifica o conflito e não resolve a assimetria de poder.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 2 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Você está no fundo da sala e escuta um grupo espalhando um boato mentiroso sobre a vida pessoal de um aluno mais quieto. Você sabe que o boato pode magoá-lo muito.
+
+Alternativas:
+
+- A1. Procurar o orientador pedagógico para relatar o boato e quem o está espalhando.IP *(Perfil: IP)* — Deve-se procurar um adulto (professor ou coordenador) para tomar providências e cortar o mal pela raiz, evitando que o assunto cresça.
+
+- A2. Confrontar o grupo, dizendo que vai contar aos pais deles.VA *(Perfil: VA)* — A ameaça gera mais conflito e pode fazer com que o grupo agressor se volte contra você.
+
+- A3. Fingir que não ouviu nada e se concentrar no seu material escolar.E *(Perfil: E)* — A indiferença do espectador sustenta a posição do agressor e o desequilíbrio de poder.
+
+- A4. Guardar a informação para si e evitar o colega que está sendo alvo do boato.V *(Perfil: V)* — O isolamento é um comportamento típico da vítima, que se sente incapaz e sem apoio.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 3 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Um aluno é constantemente ridicularizado por sua roupa simples, sendo chamado de "pobretão" na frente de outros. O colega começa a se isolar e a usar casaco mesmo no calor.
+
+Alternativas:
+
+- A1. Ignorar a situação, já que a gozação não é com você.E *(Perfil: E)* — O bullying por discriminação socioeconômica é uma manifestação de hierarquia social que precisa ser combatida.
+
+- A2. Oferecer seu apoio ao colega e perguntar se ele quer ajuda para falar com a coordenação.IP *(Perfil: IP)* — Oferecer apoio é crucial, pois as vítimas sentem-se sozinhas e com baixa autoestima.
+
+- A3. Dizer que a roupa dele é "feia mesmo" para que ele tome jeito e se vista melhor.A *(Perfil: A)* — O agressor busca reforçar o estigma e a humilhação do alvo.
+
+- A4. Ficar triste, mas evitar a convivência com o colega ridicularizado por medo de ser alvo também.V *(Perfil: V)* — O medo de ser a próxima vítima leva o espectador (ou você, como potencial vítima) a se calar.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 4 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Você é o representante de turma e percebe que, quando um colega tenta dar sua opinião, os outros riem ou debocham dele, fazendo-o calar-se.
+
+Alternativas:
+
+- A1. Defender o colega publicamente e exigir que os outros o respeitem.IP *(Perfil: IP)* — Podar a atitude de deboche em sala de aula é essencial para interromper o início do bullying.
+
+- A2. Esperar o professor voltar para a sala e cochichar sobre quem debochou.E *(Perfil: E)* — A intervenção deve ser rápida e a omissão permite que o desrespeito continue.
+
+- A3. Usar o seu poder de representante para excluí-los das atividades.VA *(Perfil: VA)* — Usar o poder para excluir reforça a violência relacional.
+
+- A4. Desistir de falar na frente da turma, por medo de que riam de você.V *(Perfil: V)* — Evitar falar e se isolar é um indício de sofrimento de bullying, gerado pelo medo da gozação.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 5 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Um aluno com necessidades especiais (NEE) é alvo de risadas e comentários sobre sua dificuldade em se expressar durante um trabalho. Você percebe a sutileza da exclusão.
+
+Alternativas:
+
+- A1. Sugerir à professora uma atividade em grupo que force a inclusão desse aluno.IP *(Perfil: IP)* — Deve-se zelar pelo respeito às diferenças e atuar para diluir o estigma, promovendo a inclusão.
+
+- A2. Fazer de conta que não percebeu, focando apenas no seu trabalho.E *(Perfil: E)* — Práticas excludentes manifestam-se de forma sutil e são facilmente banalizadas, configurando bullying.
+
+- A3. Pensar que se o aluno fosse "mais normal", as coisas seriam mais fáceis.A *(Perfil: A)* — Comentários e pensamentos discriminatórios reforçam o preconceito e o capacitismo.
+
+- A4. Sentir pena do aluno com NEE, mas não fazer nada.E *(Perfil: E)* — Grande parte das testemunhas sente simpatia, mas se cala por não saber como agir ou por medo.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 6 - Bullying Verbal e Psicológico (Foco em Humilhação e Medo)
+
+Você é o alvo: um colega te ameaça dizendo que, se você contar sobre a agressão que sofreu, ele vai te fazer passar vergonha na internet.
+
+Alternativas:
+
+- A1. Contar imediatamente aos seus pais ou ao coordenador da escola sobre a ameaça, mesmo com medo.IP *(Perfil: IP)* — Procurar o responsável ou adulto na escola é a providência imediata. Ameaças psicológicas são bullying e, no virtual, podem ser crime.
+
+- A2. Obedecer ao agressor e manter o segredo para não ser exposto.V *(Perfil: V)* — Silenciar o problema permite que a bola cresça e agrava o sofrimento.
+
+- A3. Mandar uma mensagem de volta ameaçando o agressor com algo que você sabe dele.VA *(Perfil: VA)* — A retaliação com ameaças intensifica o ciclo de violência e enquadra-se no comportamento agressivo.
+
+- A4. Ficar triste e isolado, perdendo o interesse pela escola.V *(Perfil: V)* — O desinteresse pela escola, a tristeza e o isolamento são indicadores clássicos de que o aluno está sofrendo bullying.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 8 - Bullying Físico e Material (Foco em Agressão Direta e Propriedade)
+
+No recreio, você vê um aluno maior empurrando um colega no chão, fazendo-o sujar o uniforme todo de terra. Outros colegas observam calados.
+
+Alternativas:
+
+- A1. Correr imediatamente e chamar um professor ou funcionário *(Perfil: IP)* — .
+
+- A2. Ficar calado e ignorar a situação, achando que é apenas uma briga normal.E *(Perfil: E)* — O silêncio do espectador reforça a posição do agressor e permite que o bullying continue.
+
+- A3. Entrar na confusão e empurrar o agressor para defender o colega caído.VA *(Perfil: VA)* — Reagir com violência física, mesmo em defesa, pode intensificar o conflito.
+
+- A4. Observar o uniforme sujo e pensar se o agressor o sujou de propósito, como em um ato de humilhação.V *(Perfil: V)* — Observar e não agir diante de uma agressão física/material (sujar o uniforme) é um risco, sendo importante a intervenção.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 9 - Bullying Físico e Material (Foco em Agressão Direta e Propriedade)
+
+Um grupo de alunos pega o caderno de um colega e rabisca todas as páginas, depois o devolve sujo e rasgado. O colega guarda o caderno na mochila sem dizer nada.
+
+Alternativas:
+
+- A1. Ajudar o colega a limpar o caderno e conversar com ele para que busque ajuda.IP *(Perfil: IP)* — Observar o material escolar danificado e buscar saber o que aconteceu é uma ação de cuidado, pois a vítima guarda o dano por vergonha ou medo.
+
+- A2. Achar que o colega está com o material sujo porque ele é desorganizado mesmo.E *(Perfil: E)* — É preciso ficar atento aos indícios de material escolar destruído (caneta partida, borracha cortada, folha rabiscada).
+
+- A3. Usar o caderno rabiscado para caçoar dele também.A *(Perfil: A)* — A destruição de pertences é uma forma de bullying material usada para dominar e obter prazer em causar danos.
+
+- A4. Perguntar ao colega por que ele deixou o material sujar daquele jeito.E *(Perfil: E)* — Um professor/adulto deve questionar a razão de material/uniforme estar sujo se o aluno não era assim.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 10 - Bullying Físico e Material (Foco em Agressão Direta e Propriedade)
+
+Um aluno mais velho te força a dar seu dinheiro do lanche, ameaçando te bater no caminho de volta para casa se você não o fizer.
+
+Alternativas:
+
+- A1. Ir até o orientador educacional e relatar a extorsão e a ameaça sofrida.IP *(Perfil: IP)* — A extorsão é um tipo de bullying que exige intervenção imediata de adultos. O aluno não deve deixar que essa bola cresça.
+
+- A2. Dar o dinheiro e tentar se esconder na saída da escola para não encontrá-lo novamente.V *(Perfil: V)* — Pedir mais dinheiro aos pais e ter fome ao sair da escola são consequências de ter seu dinheiro tomado.
+
+- A3. Faltar à escola no dia seguinte para evitar o agressor.V *(Perfil: V)* — O medo de ir à escola e a fobia escolar são sinais de vitimização.
+
+- A4. Chamar seus amigos para esperar na saída da escola e "dar o troco" no agressor.VA *(Perfil: VA)* — O uso de violência para revidar perpetua o ciclo de agressão e pode levar a conflitos mais sérios.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 11 - Bullying Físico e Material (Foco em Agressão Direta e Propriedade)
+
+Durante uma brincadeira no pátio, um grupo pega o óculos de um colega e joga longe, quebrando-o. O colega chora.
+
+Alternativas:
+
+- A1. Buscar o professor imediatamente para garantir que o dano material seja reparado e a agressão interrompida.IP *(Perfil: IP)* — O bullying material (estragos de objetos) é uma agressão física direta que exige intervenção de um adulto.
+
+- A2. Dizer aos agressores que a brincadeira foi sem graça, mas não denunciá-los.E *(Perfil: E)* — Criticar, mas manter o silêncio, é uma forma de omissão que permite a reincidência.
+
+- A3. Juntar os pedaços do óculos e tentar colar sozinho, sem contar a ninguém.V *(Perfil: V)* — Vítimas muitas vezes escondem a perda frequente ou dano de objetos por vergonha.
+
+- A4. Chutar o objeto favorito do agressor na próxima semana para que ele sinta o mesmo.VA *(Perfil: VA)* — Retaliação com agressão material ou física é comportamento típico da vítima-agressora.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 12 - Bullying Físico e Material (Foco em Agressão Direta e Propriedade)
+
+Você vê um colega de sala dando um tapa na cabeça de outro e dizendo: "Isso é para você aprender a ficar quieto."
+
+Alternativas:
+
+- A1. Intervir ativamente, dizendo que agressão física é inaceitável e que vai denunciar.IP *(Perfil: IP)* — A intervenção ativa, especialmente contra agressão física direta (tapas, chutes), é essencial para a segurança.
+
+- A2. Achar que o colega agredido devia ter provocado, pois "ninguém bate à toa".A *(Perfil: A)* — A agressão física é intencional e não se justifica.
+
+- A3. Ficar na sua, pois o agressor é conhecido por ser violento.E *(Perfil: E)* — O medo de ser a próxima vítima frequentemente faz as testemunhas se calarem.
+
+- A4. Aconselhar o colega agredido a começar a fazer aulas de luta para revidar.VA *(Perfil: VA)* — Aconselhar a violência como resposta perpetua o ciclo.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 14 - Bullying Social/Relacional (Foco em Exclusão e Boatos)
+
+Na formação de grupos para um trabalho importante, um colega sempre é deixado de fora, e os líderes dos grupos justificam que ele "é estranho" e "não ajuda".
+
+Alternativas:
+
+- A1. Sugerir à professora incluir esse colega em seu grupo e garantir que ele participe das tarefas.IP *(Perfil: IP)* — A exclusão social repetida é bullying relacional, que prejudica o senso de pertencimento. A inclusão promove o ambiente escolar saudável.
+
+- A2. Ignorar a exclusão e formar seu grupo sem Mariana.E *(Perfil: E)* — O isolamento e a exclusão prejudicam a vítima e a omissão do espectador permite que continue.
+
+- A3. Dizer que é melhor ele procurar ajuda porque ele tem "problema social".A *(Perfil: A)* — O agressor utiliza o bullying para prejudicar a posição social da vítima no grupo.
+
+- A4. Aceitar fazer o trabalho sozinho, para não ter que se juntar aos grupos que o excluíram.V *(Perfil: V)* — O isolamento e a dificuldade de fazer equipe são sinais nítidos de que o aluno está sendo alvo.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 15 - Bullying Social/Relacional (Foco em Exclusão e Boatos)
+
+Você percebe que um grupo de meninas está trocando olhares e sussurrando sobre uma colega nova, ignorando-a quando ela tenta se aproximar.
+
+Alternativas:
+
+- A1. Ir até a colega nova, conversar e incluí-la no seu círculo de amizades, rompendo o isolamento.IP *(Perfil: IP)* — Fortalecer as amizades e a rede de apoio atua como fator de proteção.
+
+- A2. Ficar observando a dinâmica, mas sem se envolver, para não arrumar confusão.E *(Perfil: E)* — Observar sem agir, por medo ou indiferença, é um comportamento de espectador omisso.
+
+- A3. Achar que a colega nova é quem deve se esforçar mais para ser aceita.A *(Perfil: A)* — O bullying social busca dificultar as relações da vítima com os pares.
+
+- A4. Começar a sussurrar sobre outras pessoas para desviar o foco da colega nova.VA *(Perfil: VA)* — Usar fofocas ou boatos (agressão indireta) é uma forma de bullying relacional.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 16 - Bullying Social/Relacional (Foco em Exclusão e Boatos)
+
+Um aluno mais velho te força a não brincar mais com seu melhor amigo, ameaçando te excluir do grupo popular dele.
+
+Alternativas:
+
+- A1. Falar com o professor sobre a ameaça e a tentativa de isolamento.IP *(Perfil: IP)* — Buscar ajuda adulta é vital quando o bullying tenta impor o isolamento e prejudicar as relações de amizade.
+
+- A2. Ceder à pressão e parar de falar com seu melhor amigo.V *(Perfil: V)* — O isolamento é imposto através de ameaças e coerção.
+
+- A3. Aceitar a exclusão, mas ameaçar o agressor de voltar para o grupo se ele não parar.VA *(Perfil: VA)* — Ameaça e intimidação são táticas do agressor.
+
+- A4. Ficar bravo *(Perfil: E)* — com o agressor, mas não fazer nada para preservar sua popularidade.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 18 - Cyberbullying (Agressão Virtual)
+
+Qual a primeira coisa que você deve fazer ao ver isso? Pergunta 2: O que você deve aconselhar Pedro a fazer?
+
+Pergunta 1
+
+Qual a primeira coisa que você deve fazer ao ver isso? Pergunta 2: O que você deve aconselhar Pedro a fazer?
+
+Alternativas:
+
+- A1. Salvar as imagens como prova e aconselhar Pedro a procurar um adulto imediatamente.IP *(Perfil: IP)* — Cyberbullying é um tipo de agressão que deve ser denunciada. O apoio adulto e a preservação de provas são cruciais.
+
+- A2. Responder à mensagem depreciando o agressor para defender Pedro.VA *(Perfil: VA)* — O revide (vítima-agressora) por meio virtual (cyberagressão) é uma reação que intensifica a violência.
+
+- A3. Continuar no grupo para ver o que mais vão postar, mas sem comentar.E *(Perfil: E)* — Permanecer e observar no grupo é ser cúmplice passivo do cyberbullying.
+
+- A4. Apagar a mensagem do seu celular e pensar que a culpa é do Pedro por ter tirado fotos estranhas.A *(Perfil: A)* — O agressor e seus facilitadores tendem a culpar a vítima pela agressão sofrida.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 19 - Cyberbullying (Agressão Virtual)
+
+Um colega que você não gosta está usando um perfil falso para enviar mensagens de ameaça a você, dizendo que sabe onde você mora.
+
+Alternativas:
+
+- A1. Procurar seus pais ou o professor para relatar a ameaça e salvar as mensagens como prova.IP *(Perfil: IP)* — O cyberbullying (agressão no espaço virtual) é crime e as ameaças exigem a intervenção imediata dos responsáveis.
+
+- A2. Desligar o celular e se isolar completamente das redes sociais.V *(Perfil: V)* — O isolamento é uma consequência do sofrimento.
+
+- A3. Criar um perfil falso também para ameaçar o agressor de volta.VA *(Perfil: VA)* — A retaliação virtual (cyberagressão) não resolve o problema e configura uma escalada de violência.
+
+- A4. Contar a um amigo e pedir para ele bloquear o agressor.E *(Perfil: E)* — A denúncia deve ser feita a um adulto/autoridade, pois as ameaças são sérias.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 21 - Bullying por Preconceito e Discriminação
+
+Qual a natureza desta agressão? Pergunta 2: O que você deve fazer imediatamente?
+
+Pergunta 1
+
+Qual a natureza desta agressão? Pergunta 2: O que você deve fazer imediatamente?
+
+Alternativas:
+
+- A1. Defender Luiz publicamente e chamar atenção dos demais, explicando que racismo é crime.IP *(Perfil: IP)* — O racismo e a injúria racial são violações graves de direitos. O apoio público quebra o ciclo de humilhação e incentiva o respeito.
+
+- A2. Ficar calado, sair da fila e ir embora rapidamente.V *(Perfil: V)* — O isolamento agrava a tristeza e reforça o poder do agressor.
+
+- A3. Retrucar o agressor com xingamento semelhante sobre a aparência dele.VA *(Perfil: VA)* — Retrucar perpetua o ciclo de violência e não resolve o problema, podendo agravar a situação.
+
+- A4. Dizer a Luiz para ignorar e que "ele está sendo muito sensível" com a piada.A *(Perfil: A)* — Subestimar a gravidade da discriminação é um comportamento típico dos agressores.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 22 - Bullying por Preconceito e Discriminação
+
+Um grupo de alunos ri e faz comentários maldosos sobre a religião de um colega, dizendo que suas crenças são "estranhas" e "do mal".
+
+Alternativas:
+
+- A1. Promover um Círculo de Conversa com a turma para discutir o valor da diversidade e o respeito a todas as crenças.IP *(Perfil: IP)* — O diálogo e o fortalecimento da cultura de paz são essenciais contra a intolerância religiosa e a discriminação.
+
+- A2. Achar que religião não deve ser discutida na escola e que o colega deve ter mais discrição.E *(Perfil: E)* — A omissão reforça a normalização da intolerância.
+
+- A3. Entrar na discussão, xingando o colega por causa da sua religião.A *(Perfil: A)* — Agressões verbais baseadas em preconceito são uma forma de bullying que viola o direito à diversidade.
+
+- A4. Defender o colega, mas sentir medo de ser o próximo alvo por se meter.E *(Perfil: E)* — O espectador pode sentir medo, mas a intervenção é necessária.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 24 - Fatores Associados e Contexto (Família/Escola/Risco)
+
+Você é um agressor e, em casa, seu pai frequentemente briga com sua mãe, falando alto e discutindo. Você reproduz essa agressividade na escola.
+
+Alternativas:
+
+- A1. Procurar um adulto de confiança *(Perfil: IP)* — e pedir ajuda para lidar com a raiva e a violência em casa.
+
+- A2. Continuar brigando na escola, pois a violência em casa é algo normal e você está apenas se defendendo.A *(Perfil: A)* — O indivíduo reproduz na escola o que vivencia em casa, e a violência gera violência.
+
+- A3. Chorar e se isolar dos amigos na escola, reproduzindo a apatia que vê em casa.V *(Perfil: V)* — Problemas familiares podem levar a problemas emocionais e isolamento.
+
+- A4. Bater no seu irmão mais novo ao chegar em casa para aliviar a tensão.VA *(Perfil: VA)* — O agressor pode mostrar agressividade constante, inclusive com irmãos.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 25 - Fatores Associados e Contexto (Família/Escola/Risco)
+
+Você é a vítima. Sua mãe insiste que você deve revidar a agressão na próxima vez, em vez de "ser fraco", mesmo que o agressor seja maior.
+
+Alternativas:
+
+- A1. Explicar a ela o conceito de bullying *(Perfil: IP)* — e sugerir que ela procure a escola (professor ou coordenador) para atuar em conjunto.
+
+- A2. Na próxima agressão, você tenta revidar, mesmo sabendo que é mais fraco, e piora a situação.VA *(Perfil: VA)* — A vítima-agressora é impulsionada a reagir agressivamente, mas isso aumenta a provocação do agressor inicial.
+
+- A3. Dizer à sua mãe que você está doente para não ir à escola no dia seguinte.V *(Perfil: V)* — Medo de ir à escola e sintomas físicos (dores, mal-estar) são formas de somatização da vítima.
+
+- A4. Parar de falar sobre a escola com seus pais para que não te pressionem a brigar.V *(Perfil: V)* — O não contar aos pais é um indicador de que a vítima não confia em seus responsáveis para resolver o problema.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 26 - Fatores Associados e Contexto (Família/Escola/Risco)
+
+A escola onde você estuda não tem um programa anti-bullying claro, e os professores não parecem intervir ativamente quando há problemas.
+
+Alternativas:
+
+- A1. Sugerir à direção a implementação de círculos de conversa e a capacitação de professores em práticas restaurativas.IP *(Perfil: IP)* — A ausência de programas anti-bullying e a falta de intervenção de adultos são fatores de risco. A solução envolve capacitação e práticas restaurativas.
+
+- A2. Achar que é melhor resolver os conflitos "na mão" já que os professores não ajudam.VA *(Perfil: VA)* — A violência pode ser vista como a única solução quando há omissão dos adultos.
+
+- A3. Simplesmente aceitar que a violência faz parte da escola.E *(Perfil: E)* — A tolerância à violência configura um desafio para a cidadania.
+
+- A4. Ficar com medo de ir à escola e pedir aos pais para mudar de colégio.V *(Perfil: V)* — A sensação de insegurança e a fobia escolar são consequências graves do bullying.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 28 - Diversificação de Cenários (23 Situações Adicionais)
+
+No vestiário da Educação Física, um aluno esconde as roupas de um colega e ri quando ele fica desesperado, atrasando-o para a próxima aula.
+
+Alternativas:
+
+- A1. Ajudar o colega a procurar as roupas e depois relatar o incidente de intimidação ao professor de EF.IP *(Perfil: IP)* — O bullying (material/psicológico) no vestiário é um local comum e a intervenção imediata de adultos é necessária.
+
+- A2. Fingir que não viu nada para não se meter em confusão.E *(Perfil: E)* — Omissão em ambientes pouco supervisionados permite o bullying.
+
+- A3. Dizer ao colega para não ser tão lento na hora de se trocar.A *(Perfil: A)* — O agressor busca causar constrangimento e dano emocional.
+
+- A4. Esperar o agressor sair do vestiário e estragar o material dele.VA *(Perfil: VA)* — A agressão material é uma forma de bullying.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 29 - Diversificação de Cenários (23 Situações Adicionais)
+
+Um grupo de alunos está imitando o jeito de andar e falar de um colega que tem dificuldades motoras (capacitismo), fazendo os outros rirem.
+
+Alternativas:
+
+- A1. Interromper a imitação, pedir para pararem e alertar o professor sobre a discriminação.IP *(Perfil: IP)* — Ações de discriminação exigem intervenção ativa e o combate ao preconceito.
+
+- A2. Rir por um momento, mas depois se sentir mal.E *(Perfil: E)* — Rir, mesmo que brevemente, é um reforço para o agressor.
+
+- A3. Sentir vergonha de ser amigo *(Perfil: V)* — do colega por causa da imitação.
+
+- A4. Ir até o colega e sussurrar para ele disfarçar o jeito de andar.V *(Perfil: V)* — A vítima, por vergonha, tenta esconder a "diferença".
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 30 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você ouve o professor fazer um comentário irônico e depreciativo sobre um aluno na frente da turma, o que gera risos.
+
+Alternativas:
+
+- A1. Após a aula, falar individualmente com o professor sobre o impacto negativo do comentário.IP *(Perfil: IP)* — Professores devem evitar julgamento público e ironia, pois isso cria um clima hostil e fornece elementos para a "zuação".
+
+- A2. Rir discretamente, achando que o professor estava certo.E *(Perfil: E)* — O clima de desconfiança e desrespeito é gerado por julgamentos e punições.
+
+- A3. Usar o comentário do professor para caçoar do colega mais tarde.A *(Perfil: A)* — O agressor se apropria do endosso da autoridade para perpetuar a humilhação.
+
+- A4. Não participar da aula nos próximos dias por medo de ser o próximo alvo.V *(Perfil: V)* — A perda de interesse pela aula é uma consequência do ambiente tenso.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 31 - Diversificação de Cenários (23 Situações Adicionais)
+
+Seu grupo de amigos combinou de ignorar um colega por uma semana para "dar uma lição" nele, porque ele te irritou em um jogo.
+
+Alternativas:
+
+- A1. Quebrar o combinado de exclusão e conversar com o colega irritante para resolver o conflito pacificamente.IP *(Perfil: IP)* — O bullying relacional (isolamento) é intencional e cruel. A solução deve ser o diálogo e a resolução pacífica.
+
+- A2. Seguir o combinado do grupo para não ser excluído.E *(Perfil: E)* — O medo de ser excluído leva à omissão e ao reforço do agressor.
+
+- A3. Fazer um post no grupo da turma explicando por que ele está sendo ignorado.A *(Perfil: A)* — Exposição pública para justificar a exclusão.
+
+- A4. Esperar a semana passar para retomar a amizade.E *(Perfil: E)* — Tolerar a exclusão por tempo determinado.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 32 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você descobre que um agressor está com baixíssima autoestima, sente-se feio e incapaz, e usa o bullying como forma de se sentir poderoso.
+
+Alternativas:
+
+- A1. Falar com o psicólogo escolar para que o agressor receba o suporte necessário para trabalhar sua autoestima.IP *(Perfil: IP)* — Agressores também podem estar em risco e ter baixa autoestima e problemas sociais. O psicólogo é essencial para o bem-estar socioemocional.
+
+- A2. Continuar o evitando, pois o agressor merece se sentir mal.A *(Perfil: A)* — Perpetuar o ciclo de hostilidade.
+
+- A3. Rir quando ele se mostrar vulnerável.A *(Perfil: A)* — Aproveitar a fraqueza alheia.
+
+- A4. Falar sobre a situação com outros amigos para que eles também o evitem.E/A *(Perfil: E)* — Reforçar o isolamento social.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 33 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você vê um colega pegando o lanche de outro à força, no refeitório, e a vítima está claramente triste e com fome.
+
+Alternativas:
+
+- A1. Chamar um funcionário da cantina ou um inspetor para intervir e garantir que o lanche seja devolvido ou reposto.IP *(Perfil: IP)* — O roubo de pertences é bullying físico/material. Funcionários têm um papel crucial no monitoramento.
+
+- A2. Achar que isso é "coisa de criança" e que a vítima deveria ser mais esperta.E/A *(Perfil: E)* — Ignorar ou culpar a vítima.
+
+- A3. Fingir que não viu, pois você está com muita pressa para comer.E *(Perfil: E)* — A omissão reforça a violência.
+
+- A4. Dizer ao agressor que você não vai mais emprestar sua caneta.V *(Perfil: V)* — Reação passiva e ineficaz.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 34 - Diversificação de Cenários (23 Situações Adicionais)
+
+Na aula de História, um colega faz um comentário depreciativo sobre um grupo social minoritário.
+
+Alternativas:
+
+- A1. Levantar a mão e pedir ao professor para mediar uma discussão sobre respeito e diversidade.IP *(Perfil: IP)* — É papel da escola zelar pelo respeito às diferenças e pelo diálogo, usando o currículo como oportunidade.
+
+- A2. Mandar um bilhete para o colega dizendo que ele é preconceituoso.VA *(Perfil: VA)* — Uso de agressão indireta.
+
+- A3. Achar que o professor deveria ter punido o colega, mas você não vai se manifestar.E *(Perfil: E)* — Esperar pela punição (lógica punitiva) em vez de promover o diálogo.
+
+- A4. Ficar com medo de que o agressor faça comentários sobre você na próxima aula.V *(Perfil: V)* — O medo e a insegurança comprometem a frequência escolar e o desenvolvimento.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 35 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você é um agressor e seus pais têm baixa escolaridade e estão desempregados. Você usa a força para impor respeito na escola.
+
+Alternativas:
+
+- A1. Entender que a situação familiar não justifica a violência e procurar um adulto para canalizar sua frustração de forma saudável.IP *(Perfil: IP)* — Baixa escolaridade dos pais e baixo nível socioeconômico são fatores de vulnerabilidade social que influenciam o bullying. A intervenção deve ser construtiva.
+
+- A2. Pensar que se você for o "valentão", as pessoas vão te respeitar.A *(Perfil: A)* — O bullying tem o objetivo de evidenciar o agressor como valentão e lhe dar poder.
+
+- A3. Dizer que a culpa da sua raiva é da sua situação em casa.A *(Perfil: A)* — Agressores frequentemente não assumem a responsabilidade por suas ações.
+
+- A4. Parar de ir à escola para evitar as brigas, mesmo sabendo que seus pais não se importam.V *(Perfil: V)* — Evasão escolar está ligada à falta de ligação com a escola e fatores de vulnerabilidade.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 36 - Diversificação de Cenários (23 Situações Adicionais)
+
+Uma colega mais nova está chorando no corredor e, quando você pergunta o que houve, ela diz que alunos mais velhos a intimidaram.
+
+Alternativas:
+
+- A1. Acompanhar a menina até o coordenador para que ela possa relatar o ocorrido em um ambiente seguro.IP *(Perfil: IP)* — Dar assistência e acolher a vítima é essencial. Não se deve deixar que o sofrimento seja ignorado.
+
+- A2. Aconselhar a menina a não chorar na escola, pois isso mostra fraqueza.E/A *(Perfil: E)* — Ignorar a tristeza e o choro (sem motivo aparente) é negligenciar um sintoma de bullying.
+
+- A3. Confrontar os alunos mais velhos.VA *(Perfil: VA)* — Exposição a risco desnecessário.
+
+- A4. Dizer a ela que a escola é um lugar perigoso e que ela deve ter medo.E *(Perfil: E)* — Reforçar o medo e a insegurança.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 37 - Diversificação de Cenários (23 Situações Adicionais)
+
+Um colega tem dificuldade para dormir (insônia) e baixa autoestima e está se envolvendo como agressor.
+
+Alternativas:
+
+- A1. Sugerir ao professor que encaminhe o aluno ao atendimento psicossocial da escola.IP *(Perfil: IP)* — Insônia e baixa autoestima são fatores associados ao envolvimento em bullying. O apoio psicossocial é fundamental.
+
+- A2. Não se preocupar, pois ele parece forte o suficiente para se virar sozinho.E *(Perfil: E)* — Subestimar os fatores de risco individuais.
+
+- A3. Achar que ele só precisa de mais exercícios e punição.A *(Perfil: A)* — O bullying deve ser tratado com diálogo e responsabilidade, não apenas punição.
+
+- A4. Evitar a convivência com ele.V *(Perfil: V)* — Isolar-se é uma reação comum ao conflito.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 38 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você vê um aluno chorando sem motivo aparente na sala de aula. Ele não quer falar o que aconteceu.
+
+Alternativas:
+
+- A1. Chamar um adulto para conversar com o aluno em um ambiente reservado.IP *(Perfil: IP)* — Tristeza e choro sem motivo são fortes indicativos de que o aluno está sofrendo bullying.
+
+- A2. Dizer para ele parar de chorar porque é "coisa de bebê".A *(Perfil: A)* — Uso de agressão verbal/emocional.
+
+- A3. Deixar ele chorar, achando que é ansiedade ou depressão.E *(Perfil: E)* — Muitas vezes não é depressão ou ansiedade, mas sim o sofrimento de bullying que precisa ser investigado.
+
+- A4. Tentar distraí-lo com uma piada.E *(Perfil: E)* — Ignorar a causa raiz do sofrimento.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 39 - Diversificação de Cenários (23 Situações Adicionais)
+
+No trajeto para a escola, você e outros alunos enfrentam assaltos recorrentes, o que gera medo e faz com que muitos faltem às aulas.
+
+Alternativas:
+
+- A1. Sugerir à escola que crie um canal de denúncia anônima e solicite rondas especializadas para o entorno.IP *(Perfil: IP)* — Violência no entorno afeta a segurança e a frequência escolar. Ações como rondas e canais de denúncia são estratégias de proteção.
+
+- A2. Continuar indo à escola, mas sempre com medo e ansiedade.V *(Perfil: V)* — O medo no trajeto é um fator de insegurança que afeta o desenvolvimento.
+
+- A3. Faltar às aulas, já que a violência externa não é responsabilidade da escola.E *(Perfil: E)* — A evasão ou abandono escolar são consequências da insegurança no trajeto.
+
+- A4. Andar armado *(Perfil: VA)* — para se proteger.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 40 - Diversificação de Cenários (23 Situações Adicionais)
+
+Um aluno que usa gorro e casaco em pleno calor está sendo alvo de piadas sobre sua aparência.
+
+Alternativas:
+
+- A1. Conversar com o aluno para entender por que ele usa essas roupas e se ele está tentando esconder agressões.IP *(Perfil: IP)* — O uso de gorro ou casaco em calor insuportável para esconder agressões ou marcas é um indicador de bullying.
+
+- A2. Dizer ao aluno que ele está chamando atenção e por isso está sofrendo bullying.A *(Perfil: A)* — Culpabilizar a vítima.
+
+- A3. Achar que é estranho, mas não questionar.E *(Perfil: E)* — Não ficar atento aos indícios.
+
+- A4. Jogar água no agressor para que ele se molhe e pare de incomodar.VA *(Perfil: VA)* — Agressão física (indireta) como revide.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 41 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você é a vítima e, quando tenta falar com o professor, ele diz que você está "exagerando" e que é "coisa de criança".
+
+Alternativas:
+
+- A1. Procurar o coordenador pedagógico ou o diretor, e se não resolver, falar com seus pais para que busquem a direção.IP *(Perfil: IP)* — Se o professor não tomar providência, deve-se procurar o coordenador, o diretor ou os pais. Alguém tem que tomar uma providência.
+
+- A2. Desistir de falar e aguentar o bullying calado.V *(Perfil: V)* — Não resolver o problema, deixando a "bola crescer".
+
+- A3. Fazer uma reclamação pública sobre o professor.VA *(Perfil: VA)* — Gerar um conflito institucional.
+
+- A4. Aceitar a opinião do professor e não se preocupar mais.V *(Perfil: V)* — A omissão do adulto é um problema que reforça a banalização da violência.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 42 - Diversificação de Cenários (23 Situações Adicionais)
+
+Em uma roda de conversa promovida pela escola, um colega expressa que sente que não tem ninguém para contar seus problemas.
+
+Alternativas:
+
+- A1. Oferecer-se para ser um amigo ouvinte e incentivar a criação de um canal de escuta na escola.IP *(Perfil: IP)* — O sentimento de "não poder contar com ninguém" indica baixa autoestima e isolamento. Espaços de escuta são fundamentais.
+
+- A2. Achar que isso é um problema pessoal dele e não se manifestar.E *(Perfil: E)* — 39,2% das escolas não oferecem espaços de escuta, o que é um risco.
+
+- A3. Contar para todos que ele está com problemas de confiança.A *(Perfil: A)* — Expor a vulnerabilidade do colega.
+
+- A4. Sugerir que ele apenas confie mais nos pais.E *(Perfil: E)* — Muitas vezes, a vítima não confia na mãe e no pai.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 43 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você é um aluno que se sente muito sozinho na escola e não tem amigos para brincar no recreio.
+
+Alternativas:
+
+- A1. Procurar um professor ou orientador para pedir ajuda para se integrar à turma e criar novas relações.IP *(Perfil: IP)* — O isolamento é um forte indicador de vitimização. O interventor busca apoio.
+
+- A2. Ficar sozinho, aceitando que ninguém quer sua companhia.V *(Perfil: V)* — 36,4% dos meninos e 61,5% das meninas relataram já ter se sentido sozinhos.
+
+- A3. Fazer um desenho sobre como você odeia o recreio.V *(Perfil: V)* — Cerca de 33% dos alunos afirmam odiar ou gostar mais ou menos do recreio.
+
+- A4. Ir brigar com o grupo mais forte para ser notado.VA *(Perfil: VA)* — Uso de agressividade para lutar contra a exclusão e buscar atenção.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 44 - Diversificação de Cenários (23 Situações Adicionais)
+
+No recreio, os alunos só querem saber de "lutas e empurrões", e você não gosta desse tipo de brincadeira agressiva.
+
+Alternativas:
+
+- A1. Organizar um grupo para sugerir novas brincadeiras mais pacíficas e inclusivas no recreio.IP *(Perfil: IP)* — Um elevado número de alunos (61,1% de meninos e 76,4% de meninas) afirma que os colegas só gostam de brincar de lutas e empurrões, sendo necessário promover atividades alternativas.
+
+- A2. Achar que o recreio é um lugar ruim e ficar na sala durante o intervalo.V *(Perfil: V)* — O recreio pode ser um local de violência e insegurança.
+
+- A3. Entrar na brincadeira de lutas, mesmo não gostando, para não ser excluído.E *(Perfil: E)* — Ceder à pressão social.
+
+- A4. Reclamar do recreio para o professor, mas sem propor soluções.V/E *(Perfil: V)* — Reclamação passiva.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 45 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você vê um colega que é muito amigo de um agressor, mas que, no fundo, sente simpatia pelas vítimas.
+
+Alternativas:
+
+- A1. Conversar com esse amigo, incentivando-o a usar sua influência para apoiar a vítima e interromper a agressão.IP *(Perfil: IP)* — O Interventor Positivo busca apoio de pares (testemunhas) para romper a dinâmica do agressor.
+
+- A2. Dizer ao amigo que ele é fraco por não defender a vítima.VA *(Perfil: VA)* — Julgamento e depreciação.
+
+- A3. Não interferir, pois o agressor é o líder do grupo.E *(Perfil: E)* — O medo de perder o status é um fator de omissão.
+
+- A4. Esperar que o agressor mude sozinho.E *(Perfil: E)* — A omissão permite que a violência continue.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 46 - Diversificação de Cenários (23 Situações Adicionais)
+
+Um aluno com notas altas está sendo provocado por um grupo que o chama de "nerd" e tenta fazê-lo errar questões em público.
+
+Alternativas:
+
+- A1. Defender o aluno, afirmando que boas notas são valorizadas e não devem ser motivo de humilhação.IP *(Perfil: IP)* — O bullying ataca o desempenho acadêmico, o que pode levar à diminuição da performance.
+
+- A2. Achar que o aluno deveria estudar menos para ser mais popular.E/A *(Perfil: E)* — O agressor busca desvalorizar o desempenho para reafirmar o domínio.
+
+- A3. Evitar responder a perguntas difíceis para não atrair a atenção do grupo.V *(Perfil: V)* — Auto-silenciamento e medo de falar em aula.
+
+- A4. Dizer ao professor que o aluno está tentando se exibir.A *(Perfil: A)* — A busca por poder e status do agressor.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 47 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você é um professor e vê o início de uma gozação na sala de aula durante a escolha do representante de turma (um aluno sem votos).
+
+Alternativas:
+
+- A1. Cortar imediatamente a risada e exaltar o aluno que se candidatou, valorizando sua coragem.IP *(Perfil: IP)* — O professor deve podar essa atitude em sala de aula, exaltando quem enfrentou a situação, para que o bullying não se desenvolva.
+
+- A2. Punir imediatamente os alunos que riram com suspensão.A *(Perfil: A)* — A Lei 13.185/2015 incentiva evitar a punição, privilegiando mecanismos alternativos para mudança de comportamento.
+
+- A3. Achar que o aluno precisa aprender a lidar com o fracasso.E *(Perfil: E)* — Banalizar a violência.
+
+- A4. Deixar o assunto morrer, para não atrapalhar a aula.E *(Perfil: E)* — Omissão em sala de aula.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 48 - Diversificação de Cenários (23 Situações Adicionais)
+
+Seu amigo está faltando às aulas sem permissão dos pais (gazear) e se envolvendo com uso de drogas e você sabe que ele também pratica bullying na escola.
+
+Alternativas:
+
+- A1. Procurar o orientador para que a escola articule o apoio de saúde e assistência social, alertando sobre os fatores de risco.IP *(Perfil: IP)* — Uso de drogas e faltar às aulas sem permissão são fatores associados ao bullying. É necessária uma abordagem intersetorial (saúde/educação/assistência).
+
+- A2. Faltar junto com ele, pois ele é seu amigo.E *(Perfil: E)* — Reforçar o comportamento desviante.
+
+- A3. Achar que ele está apenas se divertindo e que "dar uns pegas" é normal.E *(Perfil: E)* — Subestimar o risco.
+
+- A4. Ameaçá-lo de contar aos pais dele se ele não parar de praticar bullying.VA *(Perfil: VA)* — Ameaça/chantagem como forma de controle.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 49 - Diversificação de Cenários (23 Situações Adicionais)
+
+Você é a vítima e, além de ser agredido na escola, sofre agressão física em casa. Você se sente em total solidão.
+
+Alternativas:
+
+- A1. Conversar com o psicólogo ou um adulto da rede de proteção *(Perfil: IP)* — para relatar as violências em casa e na escola.
+
+- A2. Achar que você merece apanhar, pois se sente incapaz.V *(Perfil: V)* — Baixa autoestima e senso de incapacidade são consequências do bullying.
+
+- A3. Tentar agredir outros colegas mais fracos para sentir algum poder.VA *(Perfil: VA)* — A vítima-agressora transfere o abuso.
+
+- A4. Manter a solidão, pois você não pode confiar em ninguém.V *(Perfil: V)* — A baixa confiança impede a busca por ajuda.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 50 - Diversificação de Cenários (23 Situações Adicionais)
+
+Após a intervenção de um professor, um agressor fica quieto e chateado. O professor diz que provocar bullying é crime, baseado na nova legislação (Lei 14.811/2024).
+
+Alternativas:
+
+- A1. Sentir-se aliviado e observar se o agressor demonstra mudança de comportamento e responsabilidade.IP *(Perfil: IP)* — A nova legislação (Lei 14.811/2024) configura o bullying como crime, e a conscientização dos alunos sobre isso é fundamental.
+
+- A2. Achar que a lei não vai se aplicar a menores de idade.E *(Perfil: E)* — Os responsáveis respondem se o aluno menor de idade for processado.
+
+- A3. Dizer ao agressor que ele se deu mal e zombar dele pela ameaça legal.VA *(Perfil: VA)* — Revidar com zombaria intensifica a humilhação.
+
+- A4. Sentir que agora o professor é muito autoritário.E *(Perfil: E)* — A intervenção legal visa a proteção e a responsabilização.
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 1 - Diversificação de Cenários (23 Situações Adicionais)
+
+Ações Corretas (IP): Contabilizam ações construtivas (Interventor Positivo), promovendo empatia, diálogo, busca de apoio adulto ou inclusão.
+
+Alternativas:
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+
+Cenário 2 - Diversificação de Cenários (23 Situações Adicionais)
+
+Ações Incorretas (A/VA/V/E): Contabilizam perfis negativos ou passivos:    ◦ Agressor (A): Reforça a agressão, humilha ou busca domínio.    ◦ Vítima (V): Mostra passividade, isolamento ou silêncio, perpetuando o sofrimento.    ◦ Vítima-Agressora (VA): Escolhe o revide violento ou a transferência do abuso.    ◦ Espectador (E): Mantém a omissão ou ri, reforçando a dinâmica do agressor.Coerência e Contexto Escolar: As situações abordam temas recorrentes no Ensino Fundamental, como recreio e bullying físico, exclusão em grupos de trabalho, danos a materiais, e fatores de risco como desestrutura familiar e baixo nível socioeconômico.Analogia Final para o Uso do Quiz:Este banco de 50 situações funciona como um mapa de empatia para os alunos. Cada escolha é uma bússola que aponta para um perfil de comportamento. Ao rastrear as escolhas, o jogo não apenas identifica o papel predominante, mas educa sobre o "porquê" dessa ação ser construtiva (Sinal Verde) ou prejudicial (Sinal Vermelho), ensinando que a construção de um ambiente seguro é uma responsabilidade coletiva, onde "só estamos bem, se estivermos todos bem".
+
+Alternativas:
+
+**Perfil rastreado:** [IP = Interventor Positivo, A = Agressor, V = Vítima, VA = Vítima-Agressora, E = Espectador Omisso, VE = Espectador Excludente, EA = Espectador Agressor]
+

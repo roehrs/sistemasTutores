@@ -1,0 +1,1437 @@
+[
+  {
+    "id": 1,
+    "situacao": "Um colega está sendo chamado de \"burro\" por um aluno mais popular sempre que erra uma questão em grupo. O colega fica visivelmente triste e evita falar. Como você reage à zombaria repetida?",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar o orientador pedagógico para relatar o boato e quem o está espalhando",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Confrontar o grupo, dizendo que vai contar aos pais deles",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Fingir que não ouviu nada e se concentrar no seu material escolar",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Guardar a informação para si e evitar o colega que está sendo alvo do boato",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "situacao": "Um aluno é constantemente ridicularizado por sua roupa simples, sendo chamado de \"pobretão\" na frente de outros. O colega começa a se isolar e a usar casaco mesmo no calor.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Ignorar a situação, já que a gozação não é com você",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Oferecer seu apoio ao colega e perguntar se ele quer ajuda para falar com a coordenação",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer que a roupa dele é \"feia mesmo\" para que ele tome jeito e se vista melhor",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ficar triste, mas evitar a convivência com o colega ridicularizado por medo de ser alvo também",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "situacao": "Você é o representante de turma e percebe que, quando um colega tenta dar sua opinião, os outros riem ou debocham dele, fazendo-o calar-se.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Defender o colega publicamente e exigir que os outros o respeitem",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Esperar o professor voltar para a sala e cochichar sobre quem debochou",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Usar o seu poder de representante para excluí-los das atividades",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Desistir de falar na frente da turma, por medo de que riam de você",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "situacao": "Um aluno com necessidades especiais (NEE) é alvo de risadas e comentários sobre sua dificuldade em se expressar durante um trabalho. Você percebe a sutileza da exclusão.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sugerir à professora uma atividade em grupo que force a inclusão desse aluno",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Fazer de conta que não percebeu, focando apenas no seu trabalho",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Pensar que se o aluno fosse \"mais normal\", as coisas seriam mais fáceis",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Sentir pena do aluno com NEE, mas não fazer nada",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "situacao": "Você é o alvo: um colega te ameaça dizendo que, se você contar sobre a agressão que sofreu, ele vai te fazer passar vergonha na internet.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Contar imediatamente aos seus pais ou ao coordenador da escola sobre a ameaça, mesmo com medo",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Obedecer ao agressor e manter o segredo para não ser exposto",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Mandar uma mensagem de volta ameaçando o agressor com algo que você sabe dele",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ficar triste e isolado, perdendo o interesse pela escola",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "situacao": "No recreio, você vê um aluno maior empurrando um colega no chão, fazendo-o sujar o uniforme todo de terra. Outros colegas observam calados.",
+    "tipoBullying": "fisico",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Correr imediatamente e chamar um professor ou funcionário *(Perfil: IP)* — .",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Ficar calado e ignorar a situação, achando que é apenas uma briga normal",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Entrar na confusão e empurrar o agressor para defender o colega caído",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Observar o uniforme sujo e pensar se o agressor o sujou de propósito, como em um ato de humilhação",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "situacao": "Um grupo de alunos pega o caderno de um colega e rabisca todas as páginas, depois o devolve sujo e rasgado. O colega guarda o caderno na mochila sem dizer nada.",
+    "tipoBullying": "fisico",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Ajudar o colega a limpar o caderno e conversar com ele para que busque ajuda",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que o colega está com o material sujo porque ele é desorganizado mesmo",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Usar o caderno rabiscado para caçoar dele também",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Perguntar ao colega por que ele deixou o material sujar daquele jeito",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "situacao": "Um aluno mais velho te força a dar seu dinheiro do lanche, ameaçando te bater no caminho de volta para casa se você não o fizer.",
+    "tipoBullying": "fisico",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Ir até o orientador educacional e relatar a extorsão e a ameaça sofrida",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Dar o dinheiro e tentar se esconder na saída da escola para não encontrá-lo novamente",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Faltar à escola no dia seguinte para evitar o agressor",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Chamar seus amigos para esperar na saída da escola e \"dar o troco\" no agressor",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "situacao": "Durante uma brincadeira no pátio, um grupo pega o óculos de um colega e joga longe, quebrando-o. O colega chora.",
+    "tipoBullying": "fisico",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Buscar o professor imediatamente para garantir que o dano material seja reparado e a agressão interrompida",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Dizer aos agressores que a brincadeira foi sem graça, mas não denunciá-los",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Juntar os pedaços do óculos e tentar colar sozinho, sem contar a ninguém",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Chutar o objeto favorito do agressor na próxima semana para que ele sinta o mesmo",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "situacao": "Você vê um colega de sala dando um tapa na cabeça de outro e dizendo: \"Isso é para você aprender a ficar quieto.\"",
+    "tipoBullying": "fisico",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Intervir ativamente, dizendo que agressão física é inaceitável e que vai denunciar",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que o colega agredido devia ter provocado, pois \"ninguém bate à toa\"",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Ficar na sua, pois o agressor é conhecido por ser violento",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Aconselhar o colega agredido a começar a fazer aulas de luta para revidar",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "situacao": "Na formação de grupos para um trabalho importante, um colega sempre é deixado de fora, e os líderes dos grupos justificam que ele \"é estranho\" e \"não ajuda\".",
+    "tipoBullying": "relacional",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sugerir à professora incluir esse colega em seu grupo e garantir que ele participe das tarefas",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Ignorar a exclusão e formar seu grupo sem Mariana",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer que é melhor ele procurar ajuda porque ele tem \"problema social\"",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Aceitar fazer o trabalho sozinho, para não ter que se juntar aos grupos que o excluíram",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "situacao": "Você percebe que um grupo de meninas está trocando olhares e sussurrando sobre uma colega nova, ignorando-a quando ela tenta se aproximar.",
+    "tipoBullying": "relacional",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Ir até a colega nova, conversar e incluí-la no seu círculo de amizades, rompendo o isolamento",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Ficar observando a dinâmica, mas sem se envolver, para não arrumar confusão",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que a colega nova é quem deve se esforçar mais para ser aceita",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Começar a sussurrar sobre outras pessoas para desviar o foco da colega nova",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "situacao": "Um aluno mais velho te força a não brincar mais com seu melhor amigo, ameaçando te excluir do grupo popular dele.",
+    "tipoBullying": "relacional",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Falar com o professor sobre a ameaça e a tentativa de isolamento",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Ceder à pressão e parar de falar com seu melhor amigo",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Aceitar a exclusão, mas ameaçar o agressor de voltar para o grupo se ele não parar",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ficar bravo *(Perfil: E)* — com o agressor, mas não fazer nada para preservar sua popularidade.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "situacao": "Um colega que você não gosta está usando um perfil falso para enviar mensagens de ameaça a você, dizendo que sabe onde você mora.",
+    "tipoBullying": "virtual",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar seus pais ou o professor para relatar a ameaça e salvar as mensagens como prova",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Desligar o celular e se isolar completamente das redes sociais",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Criar um perfil falso também para ameaçar o agressor de volta",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Contar a um amigo e pedir para ele bloquear o agressor",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "situacao": "Um grupo de alunos ri e faz comentários maldosos sobre a religião de um colega, dizendo que suas crenças são \"estranhas\" e \"do mal\".",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Promover um Círculo de Conversa com a turma para discutir o valor da diversidade e o respeito a todas as crenças",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que religião não deve ser discutida na escola e que o colega deve ter mais discrição",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Entrar na discussão, xingando o colega por causa da sua religião",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Defender o colega, mas sentir medo de ser o próximo alvo por se meter",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "situacao": "Você é um agressor e, em casa, seu pai frequentemente briga com sua mãe, falando alto e discutindo. Você reproduz essa agressividade na escola.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar um adulto de confiança *(Perfil: IP)* — e pedir ajuda para lidar com a raiva e a violência em casa.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Continuar brigando na escola, pois a violência em casa é algo normal e você está apenas se defendendo",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Chorar e se isolar dos amigos na escola, reproduzindo a apatia que vê em casa",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Bater no seu irmão mais novo ao chegar em casa para aliviar a tensão",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "situacao": "Você é a vítima. Sua mãe insiste que você deve revidar a agressão na próxima vez, em vez de \"ser fraco\", mesmo que o agressor seja maior.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Explicar a ela o conceito de bullying *(Perfil: IP)* — e sugerir que ela procure a escola (professor ou coordenador) para atuar em conjunto.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Na próxima agressão, você tenta revidar, mesmo sabendo que é mais fraco, e piora a situação",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer à sua mãe que você está doente para não ir à escola no dia seguinte",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Parar de falar sobre a escola com seus pais para que não te pressionem a brigar",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "situacao": "A escola onde você estuda não tem um programa anti-bullying claro, e os professores não parecem intervir ativamente quando há problemas.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sugerir à direção a implementação de círculos de conversa e a capacitação de professores em práticas restaurativas",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que é melhor resolver os conflitos \"na mão\" já que os professores não ajudam",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Simplesmente aceitar que a violência faz parte da escola",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ficar com medo de ir à escola e pedir aos pais para mudar de colégio",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "situacao": "No vestiário da Educação Física, um aluno esconde as roupas de um colega e ri quando ele fica desesperado, atrasando-o para a próxima aula.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Ajudar o colega a procurar as roupas e depois relatar o incidente de intimidação ao professor de EF",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Fingir que não viu nada para não se meter em confusão",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer ao colega para não ser tão lento na hora de se trocar",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Esperar o agressor sair do vestiário e estragar o material dele",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "situacao": "Um grupo de alunos está imitando o jeito de andar e falar de um colega que tem dificuldades motoras (capacitismo), fazendo os outros rirem.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Interromper a imitação, pedir para pararem e alertar o professor sobre a discriminação",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Rir por um momento, mas depois se sentir mal",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Sentir vergonha de ser amigo *(Perfil: V)* — do colega por causa da imitação.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ir até o colega e sussurrar para ele disfarçar o jeito de andar",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "situacao": "Você ouve o professor fazer um comentário irônico e depreciativo sobre um aluno na frente da turma, o que gera risos.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Após a aula, falar individualmente com o professor sobre o impacto negativo do comentário",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Rir discretamente, achando que o professor estava certo",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Usar o comentário do professor para caçoar do colega mais tarde",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Não participar da aula nos próximos dias por medo de ser o próximo alvo",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "situacao": "Seu grupo de amigos combinou de ignorar um colega por uma semana para \"dar uma lição\" nele, porque ele te irritou em um jogo.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Quebrar o combinado de exclusão e conversar com o colega irritante para resolver o conflito pacificamente",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Seguir o combinado do grupo para não ser excluído",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Fazer um post no grupo da turma explicando por que ele está sendo ignorado",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Esperar a semana passar para retomar a amizade",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "situacao": "Você descobre que um agressor está com baixíssima autoestima, sente-se feio e incapaz, e usa o bullying como forma de se sentir poderoso.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Falar com o psicólogo escolar para que o agressor receba o suporte necessário para trabalhar sua autoestima",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Continuar o evitando, pois o agressor merece se sentir mal",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Rir quando ele se mostrar vulnerável",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Falar sobre a situação com outros amigos para que eles também o evitem.E/A",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "situacao": "Você vê um colega pegando o lanche de outro à força, no refeitório, e a vítima está claramente triste e com fome.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Chamar um funcionário da cantina ou um inspetor para intervir e garantir que o lanche seja devolvido ou reposto",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que isso é \"coisa de criança\" e que a vítima deveria ser mais esperta.E/A",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Fingir que não viu, pois você está com muita pressa para comer",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Dizer ao agressor que você não vai mais emprestar sua caneta",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "situacao": "Na aula de História, um colega faz um comentário depreciativo sobre um grupo social minoritário.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Levantar a mão e pedir ao professor para mediar uma discussão sobre respeito e diversidade",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Mandar um bilhete para o colega dizendo que ele é preconceituoso",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que o professor deveria ter punido o colega, mas você não vai se manifestar",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ficar com medo de que o agressor faça comentários sobre você na próxima aula",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "situacao": "Você é um agressor e seus pais têm baixa escolaridade e estão desempregados. Você usa a força para impor respeito na escola.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Entender que a situação familiar não justifica a violência e procurar um adulto para canalizar sua frustração de forma saudável",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Pensar que se você for o \"valentão\", as pessoas vão te respeitar",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer que a culpa da sua raiva é da sua situação em casa",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Parar de ir à escola para evitar as brigas, mesmo sabendo que seus pais não se importam",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "situacao": "Uma colega mais nova está chorando no corredor e, quando você pergunta o que houve, ela diz que alunos mais velhos a intimidaram.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Acompanhar a menina até o coordenador para que ela possa relatar o ocorrido em um ambiente seguro",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Aconselhar a menina a não chorar na escola, pois isso mostra fraqueza.E/A",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Confrontar os alunos mais velhos",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Dizer a ela que a escola é um lugar perigoso e que ela deve ter medo",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "situacao": "Um colega tem dificuldade para dormir (insônia) e baixa autoestima e está se envolvendo como agressor.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sugerir ao professor que encaminhe o aluno ao atendimento psicossocial da escola",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Não se preocupar, pois ele parece forte o suficiente para se virar sozinho",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que ele só precisa de mais exercícios e punição",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Evitar a convivência com ele",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "situacao": "Você vê um aluno chorando sem motivo aparente na sala de aula. Ele não quer falar o que aconteceu.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Chamar um adulto para conversar com o aluno em um ambiente reservado",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Dizer para ele parar de chorar porque é \"coisa de bebê\"",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Deixar ele chorar, achando que é ansiedade ou depressão",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Tentar distraí-lo com uma piada",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "situacao": "No trajeto para a escola, você e outros alunos enfrentam assaltos recorrentes, o que gera medo e faz com que muitos faltem às aulas.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sugerir à escola que crie um canal de denúncia anônima e solicite rondas especializadas para o entorno",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Continuar indo à escola, mas sempre com medo e ansiedade",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Faltar às aulas, já que a violência externa não é responsabilidade da escola",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Andar armado *(Perfil: VA)* — para se proteger.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "situacao": "Um aluno que usa gorro e casaco em pleno calor está sendo alvo de piadas sobre sua aparência.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Conversar com o aluno para entender por que ele usa essas roupas e se ele está tentando esconder agressões",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Dizer ao aluno que ele está chamando atenção e por isso está sofrendo bullying",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que é estranho, mas não questionar",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Jogar água no agressor para que ele se molhe e pare de incomodar",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "situacao": "Você é a vítima e, quando tenta falar com o professor, ele diz que você está \"exagerando\" e que é \"coisa de criança\".",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar o coordenador pedagógico ou o diretor, e se não resolver, falar com seus pais para que busquem a direção",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Desistir de falar e aguentar o bullying calado",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Fazer uma reclamação pública sobre o professor",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Aceitar a opinião do professor e não se preocupar mais",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "situacao": "Em uma roda de conversa promovida pela escola, um colega expressa que sente que não tem ninguém para contar seus problemas.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Oferecer-se para ser um amigo ouvinte e incentivar a criação de um canal de escuta na escola",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que isso é um problema pessoal dele e não se manifestar",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Contar para todos que ele está com problemas de confiança",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Sugerir que ele apenas confie mais nos pais",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "situacao": "Você é um aluno que se sente muito sozinho na escola e não tem amigos para brincar no recreio.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar um professor ou orientador para pedir ajuda para se integrar à turma e criar novas relações",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Ficar sozinho, aceitando que ninguém quer sua companhia",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Fazer um desenho sobre como você odeia o recreio",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ir brigar com o grupo mais forte para ser notado",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "situacao": "No recreio, os alunos só querem saber de \"lutas e empurrões\", e você não gosta desse tipo de brincadeira agressiva.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Organizar um grupo para sugerir novas brincadeiras mais pacíficas e inclusivas no recreio",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que o recreio é um lugar ruim e ficar na sala durante o intervalo",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Entrar na brincadeira de lutas, mesmo não gostando, para não ser excluído",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Reclamar do recreio para o professor, mas sem propor soluções.V/E",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "situacao": "Você vê um colega que é muito amigo de um agressor, mas que, no fundo, sente simpatia pelas vítimas.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Conversar com esse amigo, incentivando-o a usar sua influência para apoiar a vítima e interromper a agressão",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Dizer ao amigo que ele é fraco por não defender a vítima",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Não interferir, pois o agressor é o líder do grupo",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Esperar que o agressor mude sozinho",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "situacao": "Um aluno com notas altas está sendo provocado por um grupo que o chama de \"nerd\" e tenta fazê-lo errar questões em público.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Defender o aluno, afirmando que boas notas são valorizadas e não devem ser motivo de humilhação",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que o aluno deveria estudar menos para ser mais popular.E/A",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Evitar responder a perguntas difíceis para não atrair a atenção do grupo",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Dizer ao professor que o aluno está tentando se exibir",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "situacao": "Você é um professor e vê o início de uma gozação na sala de aula durante a escolha do representante de turma (um aluno sem votos).",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Cortar imediatamente a risada e exaltar o aluno que se candidatou, valorizando sua coragem",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Punir imediatamente os alunos que riram com suspensão",
+        "perfil": "agressor",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que o aluno precisa aprender a lidar com o fracasso",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Deixar o assunto morrer, para não atrapalhar a aula",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "situacao": "Seu amigo está faltando às aulas sem permissão dos pais (gazear) e se envolvendo com uso de drogas e você sabe que ele também pratica bullying na escola.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Procurar o orientador para que a escola articule o apoio de saúde e assistência social, alertando sobre os fatores de risco",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Faltar junto com ele, pois ele é seu amigo",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Achar que ele está apenas se divertindo e que \"dar uns pegas\" é normal",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Ameaçá-lo de contar aos pais dele se ele não parar de praticar bullying",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "situacao": "Você é a vítima e, além de ser agredido na escola, sofre agressão física em casa. Você se sente em total solidão.",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Conversar com o psicólogo ou um adulto da rede de proteção *(Perfil: IP)* — para relatar as violências em casa e na escola.",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que você merece apanhar, pois se sente incapaz",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Tentar agredir outros colegas mais fracos para sentir algum poder",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Manter a solidão, pois você não pode confiar em ninguém",
+        "perfil": "vitima",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "situacao": "Após a intervenção de um professor, um agressor fica quieto e chateado. O professor diz que provocar bullying é crime, baseado na nova legislação (Lei 14.811/2024).",
+    "tipoBullying": "verbal",
+    "alternativas": [
+      {
+        "id": "a",
+        "texto": "Sentir-se aliviado e observar se o agressor demonstra mudança de comportamento e responsabilidade",
+        "perfil": "interventor",
+        "correta": true,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "b",
+        "texto": "Achar que a lei não vai se aplicar a menores de idade",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "c",
+        "texto": "Dizer ao agressor que ele se deu mal e zombar dele pela ameaça legal",
+        "perfil": "vitima-agressora",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      },
+      {
+        "id": "d",
+        "texto": "Sentir que agora o professor é muito autoritário",
+        "perfil": "espectador",
+        "correta": false,
+        "explicacao": "Explicação não disponível"
+      }
+    ]
+  }
+]
